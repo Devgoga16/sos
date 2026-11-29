@@ -1,0 +1,852 @@
+<!doctype html>
+<html lang="es-PE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SOS Conductores | Logística, Delivery, Almacén y Choferes en Lima</title>
+<meta name="description" content="SOS Conductores: logística, delivery, almacén y choferes de reemplazo en Lima. Siempre abiertos. Cotiza por WhatsApp al 997 966 432.">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="assets/brand/favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="assets/brand/svg/sos-icono-app.svg">
+<link rel="apple-touch-icon" href="assets/brand/png/sos-icono-app-180px.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,600;1,700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#111111; --ink-2:#1C1C1C; --ink-3:#2B2B2B;
+  --amber:#FFB33D; --amber-2:#F99A06; --amber-deep:#9C6104; --amber-soft:#FFF1DB; --amber-tint:#FFF9F0;
+  --bg:#FFFFFF; --bg-2:#F7F7F5; --line:#ECECEA; --line-2:#E2E2DF;
+  --text:#1D1D1D; --muted:#6B6B67; --muted-2:#9A9A95;
+  --sage:#E7F3EC; --sky:#EAF5F8;
+  --wa:#25D366;
+  --r:18px; --max:1120px;
+  --shadow:0 1px 2px rgba(17,17,17,.04),0 8px 24px -12px rgba(17,17,17,.12);
+  --ease-out:cubic-bezier(.23,1,.32,1);
+  --ease-in-out:cubic-bezier(.77,0,.175,1);
+  /* theme-aware surfaces */
+  color-scheme:light;
+  --surface:#FFFFFF; --ink-strong:#000000; --on-amber:#111111;
+  --nav-bg:rgba(255,255,255,.88); --why-line:#F1EAD8; --tint-mid:#FFF1DB;
+  --sky:#EAF5F8; --cloud:#FFFFFF; --map-bg:#F1F0EC; --map-road:#FFFFFF; --map-park:#E3EFE6; --shelf:#2B2B2B;
+  --chat-bg:#EFEAE2; --msg-me:#D9FDD3; --msg-them:#FFFFFF; --msg-text:#1D1D1D;
+  --map-filter:grayscale(.5) contrast(1.05);
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  color-scheme:dark;
+  --bg:#0E0E0D; --bg-2:#1A1A18; --surface:#151514; --line:#262624; --line-2:#34342F;
+  --ink:#F3F3F0; --ink-2:#E5E5E1; --ink-3:#CFCFCA; --ink-strong:#FFFFFF; --text:#E4E4E0; --muted:#A5A59F; --muted-2:#7C7C76;
+  --amber-deep:#FFB33D; --amber-soft:rgba(255,179,61,.14); --amber-tint:rgba(255,179,61,.06);
+  --nav-bg:rgba(14,14,13,.82); --why-line:#2B2720; --tint-mid:#19150D;
+  --shadow:0 1px 2px rgba(0,0,0,.4),0 12px 28px -14px rgba(0,0,0,.7);
+  --sky:#16222A; --cloud:#24323B; --map-bg:#1C1C1A; --map-road:#2C2C29; --map-park:#1E2A22; --shelf:#D6D6D1;
+  --chat-bg:#0B141A; --msg-me:#005C4B; --msg-them:#202C33; --msg-text:#E9EDEF;
+  --map-filter:invert(.9) hue-rotate(180deg) grayscale(.6) contrast(.95);
+}}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --bg:#0E0E0D; --bg-2:#1A1A18; --surface:#151514; --line:#262624; --line-2:#34342F;
+  --ink:#F3F3F0; --ink-2:#E5E5E1; --ink-3:#CFCFCA; --ink-strong:#FFFFFF; --text:#E4E4E0; --muted:#A5A59F; --muted-2:#7C7C76;
+  --amber-deep:#FFB33D; --amber-soft:rgba(255,179,61,.14); --amber-tint:rgba(255,179,61,.06);
+  --nav-bg:rgba(14,14,13,.82); --why-line:#2B2720; --tint-mid:#19150D;
+  --shadow:0 1px 2px rgba(0,0,0,.4),0 12px 28px -14px rgba(0,0,0,.7);
+  --sky:#16222A; --cloud:#24323B; --map-bg:#1C1C1A; --map-road:#2C2C29; --map-park:#1E2A22; --shelf:#D6D6D1;
+  --chat-bg:#0B141A; --msg-me:#005C4B; --msg-them:#202C33; --msg-text:#E9EDEF;
+  --map-filter:invert(.9) hue-rotate(180deg) grayscale(.6) contrast(.95);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font-family:Inter,system-ui,sans-serif;color:var(--text);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden;background:var(--bg);-webkit-tap-highlight-color:transparent}
+::selection{background:var(--amber);color:var(--ink)}
+:focus-visible{outline:2px solid var(--ink);outline-offset:3px;border-radius:8px}
+p{text-wrap:pretty}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{font-weight:500;letter-spacing:-.025em;line-height:1.12;color:var(--ink);text-wrap:balance}
+em.k{font-style:italic;font-weight:700;color:var(--amber-deep)}
+.page{background:var(--bg);overflow:clip}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+section{padding:96px 0}
+.pill{display:inline-block;font-size:12px;font-weight:600;color:var(--amber-deep);background:var(--amber-soft);padding:6px 14px;border-radius:999px}
+.head{text-align:center;max-width:640px;margin:0 auto 52px}
+.head h2{font-size:clamp(30px,4vw,44px);margin:16px 0 14px}
+.head p{color:var(--muted);font-size:16px}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font:600 15px/1 Inter,sans-serif;padding:15px 22px;border-radius:999px;border:1px solid transparent;cursor:pointer;transition:transform 160ms var(--ease-out),background-color 200ms ease,box-shadow 200ms ease,border-color 200ms ease;white-space:nowrap;touch-action:manipulation;user-select:none;-webkit-user-select:none}
+.btn:active{transform:scale(.97)}
+.btn:focus-visible{border-radius:999px}
+.btn svg{width:19px;height:19px;flex:none}
+.btn-out{background:var(--surface);border-color:var(--line-2);color:var(--ink);box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.btn-out .ci{width:24px;height:24px;border-radius:50%;border:1.5px solid var(--ink);display:grid;place-items:center;transition:transform 200ms var(--ease-out)}
+.btn-out .ci svg{width:13px;height:13px}
+.btn-pri{background:var(--amber);color:var(--on-amber);box-shadow:0 10px 24px -10px rgba(255,179,61,.8),inset 0 -2px 0 rgba(0,0,0,.08)}
+.btn-dark{background:var(--ink);color:var(--bg)}
+.btn-sm{padding:10px 16px;font-size:13.5px}
+.btn-white{background:#fff;color:#111}
+
+/* Nav */
+.nav{position:sticky;top:0;z-index:50;background:var(--nav-bg);backdrop-filter:saturate(180%) blur(12px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:72px;gap:16px}
+.brand{display:flex;align-items:center;gap:10px;white-space:nowrap}
+.brand img{width:38px;height:38px;border-radius:10px;display:block}
+.brand b{font-weight:700;font-size:18px;letter-spacing:-.02em}
+.brand b span{color:var(--amber-deep)}
+.menu{display:flex;gap:28px;list-style:none}
+.menu a{font-size:14px;font-weight:500;color:var(--ink);padding:6px 0;position:relative;white-space:nowrap}
+.menu a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--amber);transform:scaleX(0);transform-origin:left;transition:transform 220ms var(--ease-out)}
+.menu a.on::after{transform:scaleX(1)}
+.menu a.on{color:var(--amber-deep)}
+.nav-cta{display:flex;gap:8px;align-items:center}
+.theme-btn{position:relative;width:40px;height:40px;border-radius:50%;border:1px solid var(--line-2);background:var(--surface);color:var(--ink);display:grid;place-items:center;cursor:pointer;transition:transform 160ms var(--ease-out),border-color 150ms ease;touch-action:manipulation}
+.theme-btn:active{transform:scale(.92)}
+.theme-btn svg{position:absolute;width:18px;height:18px;transition:transform 300ms var(--ease-out),opacity 200ms ease,filter 200ms ease}
+.theme-btn .i-sun{opacity:0;transform:rotate(-90deg) scale(.6);filter:blur(2px)}
+.theme-dark .theme-btn .i-moon{opacity:0;transform:rotate(90deg) scale(.6);filter:blur(2px)}
+.theme-dark .theme-btn .i-sun{opacity:1;transform:none;filter:none}
+::view-transition-old(root),::view-transition-new(root){animation:none;mix-blend-mode:normal}
+.burger{display:none;width:42px;height:42px;border-radius:50%;border:1px solid var(--line-2);background:var(--surface);align-items:center;justify-content:center;cursor:pointer;transition:transform 160ms var(--ease-out);touch-action:manipulation}
+.burger:active{transform:scale(.94)}
+.burger span,.burger span::before,.burger span::after{display:block;width:16px;height:2px;background:var(--ink);border-radius:2px;position:relative}
+.burger span::before,.burger span::after{content:"";position:absolute;left:0}
+.burger span::before{top:-5px}.burger span::after{top:5px}
+.burger span{transition:background-color 150ms ease}
+.burger span::before,.burger span::after{transition:transform 250ms var(--ease-out)}
+.burger[aria-expanded="true"] span{background:transparent}
+.burger[aria-expanded="true"] span::before{transform:translateY(5px) rotate(45deg)}
+.burger[aria-expanded="true"] span::after{transform:translateY(-5px) rotate(-45deg)}
+
+/* Hero */
+.hero{padding:88px 0 0;text-align:center}
+.hero h1{font-size:clamp(38px,5.8vw,68px);max-width:860px;margin:0 auto 20px}
+.hero p.lead{color:var(--muted);font-size:17px;max-width:560px;margin:0 auto 34px}
+.ctas{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.hero-art{margin:56px auto 0;max-width:1000px;padding:0 24px}
+.hero-art svg{width:100%;height:auto}
+.t-sky{fill:var(--sky)}.t-cloud{fill:var(--cloud)}.t-mapbg{fill:var(--map-bg)}.t-road{stroke:var(--map-road)}.t-park{fill:var(--map-park)}.t-ink{fill:var(--ink)}.t-surface{fill:var(--surface)}.t-shelf{stroke:var(--shelf)}
+.js .car{animation:carIn 1100ms var(--ease-out) 350ms both}
+@keyframes carIn{from{transform:translateX(-140px);opacity:0}}
+
+/* Services: reasons grid */
+.cards{display:grid;grid-template-columns:repeat(6,1fr);gap:18px}
+.card{grid-column:span 2;border:1px solid var(--line);border-radius:var(--r);padding:10px;background:var(--surface);transition:box-shadow 250ms ease,transform 250ms var(--ease-out),border-color 200ms ease;display:flex;flex-direction:column}
+.card.big{grid-column:span 3}
+.mock{background:var(--bg-2);border-radius:12px;height:220px;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center}
+.card.big .mock{height:250px}
+.card-b{padding:18px 12px 12px;display:flex;flex-direction:column;flex:1}
+.card-b h3{font-size:18px;font-weight:600;margin-bottom:6px}
+.card-b p{color:var(--muted);font-size:14.5px;flex:1}
+.card-b a{margin-top:14px;font-size:14px;font-weight:600;display:inline-flex;align-items:center;gap:6px;color:var(--ink)}
+.card-b a{transition:color 150ms ease}
+.card-b a svg{width:16px;height:16px;transition:transform 200ms var(--ease-out)}
+/* mock bits */
+.ui{background:var(--surface);border-radius:12px;box-shadow:0 10px 30px -12px rgba(0,0,0,.18);font-size:12px;color:var(--text)}
+.ui-row{display:flex;align-items:center;gap:10px}
+.dot{width:10px;height:10px;border-radius:50%;flex:none}
+.ui .t{font-weight:600;font-size:13px}
+.ui .s{color:var(--muted-2);font-size:11px}
+.ui .bt{background:var(--amber);color:var(--on-amber);font-weight:600;text-align:center;border-radius:8px;padding:8px;font-size:12px}
+.tag-float{position:absolute;background:var(--surface);color:var(--ink);border-radius:999px;padding:6px 12px;font-size:11.5px;font-weight:600;box-shadow:0 8px 20px -10px rgba(0,0,0,.25);display:flex;align-items:center;gap:6px}
+
+/* Steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.step{border-top:2px solid var(--line);padding-top:22px;position:relative}
+.step::before{content:"";position:absolute;top:-2px;left:0;width:100%;height:2px;background:var(--amber);transform:scaleX(0);transform-origin:left;transition:transform 700ms var(--ease-in-out)}
+.step.in::before{transform:scaleX(1)}
+.step:nth-child(2)::before{transition-delay:250ms}
+.step:nth-child(3)::before{transition-delay:500ms}
+.step .lab{font-size:13px;font-weight:600;color:var(--muted);margin-bottom:14px;display:flex;gap:10px}
+.step .lab b{color:var(--ink)}
+.step h3{font-size:17px;font-weight:600;margin-bottom:8px}
+.step p{color:var(--muted);font-size:14.5px}
+
+/* About panel */
+.panel{border:1px solid var(--line);border-radius:22px;display:grid;grid-template-columns:1.6fr 1fr;overflow:hidden;margin-top:48px;text-align:left}
+.panel-l{padding:28px;border-right:1px solid var(--line)}
+.panel-l .top{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px;gap:12px;flex-wrap:wrap}
+.panel-l h4{font-size:16px;font-weight:600}
+.panel-l .chip{font-size:12px;color:var(--muted);border:1px solid var(--line-2);border-radius:999px;padding:6px 12px}
+.chat{background:var(--chat-bg);border-radius:16px;overflow:hidden}
+.chat-h{background:var(--surface);display:flex;align-items:center;gap:10px;padding:12px 16px;border-bottom:1px solid var(--line)}
+.chat-h img{width:34px;height:34px;border-radius:50%}
+.chat-h b{font-size:14px;font-weight:600;display:block;line-height:1.2}
+.chat-h small{font-size:11.5px;color:var(--muted)}
+.chat-b{padding:20px 16px;display:flex;flex-direction:column;gap:10px;min-height:250px}
+.msg{color:var(--msg-text);max-width:78%;padding:10px 12px;border-radius:12px;font-size:13.5px;line-height:1.45;box-shadow:0 1px 1px rgba(0,0,0,.06)}
+.msg.me{align-self:flex-end;background:var(--msg-me);border-top-right-radius:4px}
+.msg.them{align-self:flex-start;background:var(--msg-them);border-top-left-radius:4px}
+.chat-f{background:var(--surface);padding:10px 12px;display:flex;gap:8px;align-items:center}
+.chat-f span{flex:1;background:var(--bg-2);border-radius:999px;padding:9px 14px;font-size:12.5px;color:var(--muted-2)}
+.chat-f i{width:34px;height:34px;border-radius:50%;background:var(--wa);display:grid;place-items:center;color:#fff}
+.chat-f i svg{width:16px;height:16px}
+.chat-note{font-size:11.5px;color:var(--muted-2);margin-top:10px;text-align:center}
+.panel-r{display:flex;flex-direction:column}
+.kpi{padding:22px 26px;border-bottom:1px solid var(--line);flex:1;display:flex;flex-direction:column;justify-content:center}
+.kpi:last-child{border-bottom:0}
+.kpi small{font-size:12.5px;color:var(--muted)}
+.kpi-row{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-top:4px}
+.kpi b{font-size:26px;font-weight:600;letter-spacing:-.02em}
+.kpi em{font-style:normal;font-size:12px;font-weight:600;color:var(--amber-deep);background:var(--amber-soft);padding:3px 8px;border-radius:999px;white-space:nowrap}
+
+/* Why (tinted) */
+.tinted{background:linear-gradient(180deg,var(--amber-tint) 0%,var(--tint-mid) 50%,var(--amber-tint) 100%)}
+.why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.why{background:var(--surface);border:1px solid var(--why-line);border-radius:var(--r);padding:24px;display:flex;flex-direction:column}
+.why .ics{display:flex;gap:4px;margin-bottom:16px;color:var(--amber)}
+.why .ics svg{width:16px;height:16px}
+.why h3{font-size:16.5px;font-weight:600;margin-bottom:8px}
+.why p{color:var(--muted);font-size:14.5px;flex:1}
+.why .who{display:flex;align-items:center;gap:10px;margin-top:20px;padding-top:16px;border-top:1px solid var(--line)}
+.why .who img{width:30px;height:30px;border-radius:50%}
+.why .who b{font-size:13px;font-weight:600;display:block;line-height:1.2}
+.why .who small{font-size:11.5px;color:var(--muted)}
+
+/* FAQ */
+.faq-grid{display:grid;grid-template-columns:220px 1fr;gap:48px;align-items:start}
+.cats{list-style:none;display:flex;flex-direction:column;gap:4px;position:sticky;top:100px}
+.cats button{all:unset;cursor:pointer;display:block;font-size:14px;color:var(--muted);padding:8px 14px;border-left:2px solid transparent;transition:color 150ms ease,border-color 150ms ease,background-color 150ms ease,transform 160ms var(--ease-out);touch-action:manipulation}
+.cats button:active{transform:scale(.97)}
+.cats button:focus-visible{outline:2px solid var(--ink);outline-offset:2px;border-radius:8px}
+.cats button.on{color:var(--ink);font-weight:600;border-color:var(--amber)}
+.qa{display:flex;flex-direction:column}
+details{border-bottom:1px solid var(--line)}
+details[hidden]{display:none}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 0;font-size:16px;font-weight:600;color:var(--ink);touch-action:manipulation}
+summary::-webkit-details-marker{display:none}
+summary .pm{width:28px;height:28px;border-radius:50%;border:1px solid var(--line-2);display:grid;place-items:center;flex:none;transition:transform 220ms var(--ease-out),background-color 150ms ease,border-color 150ms ease}
+summary .pm svg{width:13px;height:13px}
+details[open] summary .pm{transform:rotate(45deg);background:var(--amber);border-color:var(--amber);color:var(--on-amber)}
+details p{color:var(--muted);font-size:14.5px;padding:0 44px 22px 0}
+details[open] p{animation:faqIn 260ms var(--ease-out)}
+@keyframes faqIn{from{opacity:0;transform:translateY(-6px)}}
+.qa details.show{animation:faqIn 240ms var(--ease-out) both}
+
+/* Coverage + contact */
+.cc-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.box{border:1px solid var(--line);border-radius:22px;padding:28px;background:var(--surface)}
+.box h3{font-size:24px;margin:14px 0 10px}
+.box > p{color:var(--muted);font-size:15px;margin-bottom:20px}
+.map{border-radius:14px;overflow:hidden;aspect-ratio:16/10;background:var(--bg-2);position:relative}
+.map iframe{width:100%;height:100%;border:0;filter:var(--map-filter)}
+.map .tag-float{left:14px;bottom:14px}
+.list{list-style:none;display:grid;gap:10px;margin-top:18px}
+.list li{display:flex;gap:10px;align-items:center;font-size:14.5px}
+.list svg{width:18px;height:18px;color:var(--amber-deep);flex:none}
+.chan{display:grid;gap:10px;margin-bottom:20px}
+.chan a{display:flex;align-items:center;gap:14px;border:1px solid var(--line);border-radius:14px;padding:12px 14px;transition:border-color 150ms ease,background-color 150ms ease,transform 160ms var(--ease-out);touch-action:manipulation}
+.chan a:active{transform:scale(.98)}
+.chan .ic{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:var(--bg-2);flex:none}
+.chan .ic.wa{background:var(--wa);color:#fff}
+.chan .ic svg{width:18px;height:18px}
+.chan small{display:block;font-size:12px;color:var(--muted);line-height:1.2}
+.chan b{font-size:14.5px;font-weight:600;word-break:break-word}
+.field{margin-bottom:12px}
+.field label{display:block;font-size:13px;font-weight:600;margin-bottom:6px}
+.field input,.field select,.field textarea{width:100%;font:16px Inter,sans-serif;padding:12px 14px;border:1px solid var(--line-2);border-radius:12px;background:var(--surface);color:var(--text);transition:border-color .2s,box-shadow .2s}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--amber);box-shadow:0 0 0 4px rgba(255,179,61,.18)}
+.field input.bad{border-color:#E5484D;box-shadow:0 0 0 4px rgba(229,72,77,.12);animation:shake 320ms var(--ease-out)}
+@keyframes shake{20%{transform:translateX(-5px)}45%{transform:translateX(4px)}70%{transform:translateX(-2px)}}
+.field textarea{min-height:90px;resize:vertical}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+form .btn{width:100%;margin-top:4px}
+.note{font-size:12px;color:var(--muted-2);text-align:center;margin-top:10px}
+
+/* Dark CTA */
+.cta{position:relative;background:#0B0B0B;color:#fff;text-align:center;padding:110px 0;overflow:hidden}
+.cta svg.bg{position:absolute;inset:0;width:100%;height:100%}
+.cta::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,11,11,.75) 0%,rgba(11,11,11,.35) 55%,rgba(11,11,11,.85) 100%)}
+.cta .wrap{position:relative;z-index:1}
+.cta h2{color:#fff;font-size:clamp(30px,4.6vw,50px);margin-bottom:14px}
+.cta h2 em.k{color:var(--amber)}
+.cta p{color:#CFCFCB;font-size:16px;max-width:520px;margin:0 auto 30px}
+
+/* Footer */
+footer{background:#0B0B0B;color:#BDBDB8;padding:56px 0 0;box-shadow:inset 0 1px 0 rgba(255,255,255,.07)}
+.ft{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:36px;padding-bottom:48px}
+.ft h4{color:#fff;font-size:14px;font-weight:600;margin-bottom:14px}
+.ft ul{list-style:none;display:grid;gap:9px;font-size:13.5px}
+.ft a{transition:color 150ms ease}
+.ft .tagline{color:#fff;font-size:22px;font-weight:500;letter-spacing:-.02em;line-height:1.3;max-width:280px;margin-top:20px}
+.ft .tagline em{font-style:italic;font-weight:700;color:var(--amber)}
+.ft-bar{background:var(--amber);color:var(--on-amber);font-size:12.5px;font-weight:500}
+.ft-bar .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-top:14px;padding-bottom:14px}
+.ft-bar a{margin-left:18px}
+
+/* Floating */
+.fab{position:fixed;right:22px;bottom:22px;z-index:60;width:58px;height:58px;border-radius:50%;background:var(--wa);color:#fff;display:grid;place-items:center;box-shadow:0 12px 28px -8px rgba(37,211,102,.7);transition:transform 200ms var(--ease-out);touch-action:manipulation}
+.fab:active{transform:scale(.94)}
+.js .fab{animation:fabIn 500ms var(--ease-out) 1200ms both}
+@keyframes fabIn{from{opacity:0;transform:scale(.85) translateY(8px)}}
+.fab svg{width:30px;height:30px}
+.mbar{display:none}
+
+/* Reveal */
+.js .rv{opacity:0;transform:translateY(12px);transition:opacity 500ms var(--ease-out),transform 600ms var(--ease-out);transition-delay:var(--d,0ms)}
+.js .rv.in{opacity:1;transform:none}
+
+/* Hover effects only on devices with a real pointer */
+@media (hover:hover) and (pointer:fine){
+  .btn-out:hover,.theme-btn:hover{border-color:var(--ink)}
+  .btn-out:hover .ci{transform:translateX(2px)}
+  .btn-pri:hover{background:var(--amber-2)}
+  .btn-dark:hover{background:var(--ink-strong)}
+  .btn-white:hover{background:#F2F2EF}
+  .menu a:hover::after{transform:scaleX(1)}
+  .card:hover{box-shadow:var(--shadow);transform:translateY(-3px);border-color:var(--line-2)}
+  .card-b a:hover{color:var(--amber-deep)}
+  .card-b a:hover svg{transform:translateX(3px)}
+  .cats button:hover{color:var(--ink)}
+  summary:hover .pm{border-color:var(--ink)}
+  .chan a:hover{border-color:var(--amber);background:var(--amber-tint)}
+  .ft a:hover{color:var(--amber)}
+  .fab:hover{transform:scale(1.06)}
+}
+
+@media (max-width:1100px){
+  .menu{display:none}
+  .burger{display:flex}
+  .menu.open{display:flex;flex-direction:column;gap:0;position:absolute;top:72px;left:0;right:0;background:var(--surface);padding:8px 24px 18px;border-bottom:1px solid var(--line);box-shadow:var(--shadow);transition:opacity 200ms var(--ease-out),transform 200ms var(--ease-out)}
+  @starting-style{.menu.open{opacity:0;transform:translateY(-8px)}}
+  .menu.open a{display:block;padding:14px 0;border-bottom:1px solid var(--line);font-size:16px}
+  .menu.open a::after{display:none}
+}
+@media (max-width:900px){
+  .cards{grid-template-columns:1fr 1fr}
+  .card,.card.big{grid-column:span 1}
+  .card.wide{grid-column:span 2}
+  .panel{grid-template-columns:1fr}
+  .panel-l{border-right:0;border-bottom:1px solid var(--line)}
+  .panel-r{display:grid;grid-template-columns:1fr 1fr}
+  .kpi{border-right:1px solid var(--line)}
+  .kpi:nth-child(2n){border-right:0}
+  .kpi:nth-child(3){border-bottom:0}
+  .why-grid{grid-template-columns:1fr 1fr}
+  .faq-grid{grid-template-columns:1fr;gap:20px}
+  .cats{position:static;flex-direction:row;overflow-x:auto;gap:8px;padding-bottom:4px;scrollbar-width:none}
+  .cats button{border:1px solid var(--line-2);border-radius:999px;padding:8px 14px;white-space:nowrap}
+  .cats button.on{border-color:var(--ink);background:var(--ink);color:var(--bg)}
+  .cc-grid{grid-template-columns:1fr}
+  .ft{grid-template-columns:1fr 1fr}
+}
+@media (max-width:640px){
+  section{padding:72px 0}
+  .wrap{padding:0 16px}
+  .nav-cta .btn-out,.nav-cta .btn-dark{display:none}
+  .hero{padding-top:56px}
+  .hero h1{font-size:clamp(34px,10vw,44px)}
+  .ctas .btn{width:100%}
+  .hero-art{padding:0 8px;margin-top:40px}
+  .cards,.why-grid,.steps,.row2{grid-template-columns:1fr}
+  .card.wide{grid-column:span 1}
+  .mock,.card.big .mock{height:210px}
+  .panel-l{padding:18px}
+  .panel-r{grid-template-columns:1fr}
+  .kpi{border-right:0}
+  .kpi:nth-child(3){border-bottom:1px solid var(--line)}
+  .box{padding:22px 18px}
+  details p{padding-right:0}
+  .ft{grid-template-columns:1fr}
+  .fab{display:none}
+  .mbar{display:grid;grid-template-columns:1fr 1.4fr;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:60;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:var(--nav-bg);backdrop-filter:blur(12px);border-top:1px solid var(--line)}
+  .mbar .btn{padding:13px 10px}
+  body{padding-bottom:72px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important}
+  .js .rv{transform:none;transition:opacity 300ms ease}
+  .card,.btn,.chan a,.fab{transform:none!important}
+  .step::before{transition:none}
+}
+</style>
+<script>
+(function(){var d=document.documentElement;d.classList.add('js');
+  var t=null;try{t=localStorage.getItem('sos-theme')}catch(e){}
+  if(t==='light'||t==='dark')d.setAttribute('data-theme',t);
+  var dark=t?t==='dark':window.matchMedia('(prefers-color-scheme: dark)').matches;
+  d.classList.toggle('theme-dark',dark);
+  var m=document.querySelector('meta[name=theme-color]');if(m)m.content=dark?'#0E0E0D':'#FFFFFF';
+})();
+</script>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35M12.05 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.89 9.88m8.41-18.3A11.81 11.81 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.89 0-3.18-1.24-6.16-3.48-8.41"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></g></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></g></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></g></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m8 12 3 3 5-6"/></g></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7L12 17.3 5.8 20.9l1.6-7L2 9.2l7.1-.6z"/></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 3v12m-5-5 5 5 5-5M5 21h14"/></symbol>
+</svg>
+
+<div class="page">
+
+<!-- NAV -->
+<header class="nav">
+  <div class="wrap">
+    <a href="#inicio" class="brand" aria-label="SOS Conductores, inicio">
+      <img src="assets/brand/svg/sos-icono-app.svg" alt="" width="38" height="38">
+      <b>SOS <span>Conductores</span></b>
+    </a>
+    <ul class="menu" id="menu">
+      <li><a href="#inicio" class="on">Inicio</a></li>
+      <li><a href="#servicios">Servicios</a></li>
+      <li><a href="#nosotros">Nosotros</a></li>
+      <li><a href="#por-que">¿Por qué elegirnos?</a></li>
+      <li><a href="#cobertura">Cobertura</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+    <div class="nav-cta">
+      <button class="theme-btn" id="themeBtn" type="button" aria-label="Cambiar a modo oscuro" title="Cambiar tema">
+        <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></g></svg>
+      </button>
+      <a class="btn btn-out btn-sm" href="tel:+51997966432">Llamar</a>
+      <a class="btn btn-dark btn-sm wa-link" href="#" data-msg="Hola SOS Conductores, quisiera solicitar una cotización.">Cotizar</a>
+      <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main>
+<!-- HERO -->
+<section class="hero" id="inicio">
+  <div class="wrap">
+    <h1 class="rv">SOS <em class="k">Conductores</em>&nbsp;– Llega seguro, nosotros manejamos</h1>
+    <p class="lead rv">Logística, delivery, almacén y choferes de reemplazo en Lima. Siempre abiertos y con atención directa por WhatsApp.</p>
+    <div class="ctas rv">
+      <a class="btn btn-out" href="#servicios"><span class="ci"><svg><use href="#i-arrow"/></svg></span>Ver servicios</a>
+      <a class="btn btn-pri wa-link" href="#" data-msg="Hola SOS Conductores, quisiera solicitar una cotización."><svg><use href="#i-wa"/></svg>Cotizar por WhatsApp</a>
+    </div>
+  </div>
+  <div class="hero-art rv" aria-hidden="true">
+    <svg viewBox="0 0 1000 330">
+      <!-- sky -->
+      <path d="M120 318 Q70 270 110 225 Q80 160 150 140 Q170 70 270 80 Q340 20 450 55 Q540 10 640 50 Q740 30 800 95 Q900 95 905 170 Q960 200 930 250 Q960 290 930 318 Z" class="t-sky"/>
+      <g class="t-cloud"><rect x="560" y="70" width="60" height="12" rx="6"/><rect x="575" y="62" width="30" height="14" rx="7"/><rect x="380" y="120" width="54" height="10" rx="5"/><rect x="392" y="113" width="26" height="12" rx="6"/><rect x="770" y="130" width="46" height="10" rx="5"/></g>
+      <!-- tree -->
+      <g>
+        <path d="M232 318 Q226 260 212 200 M232 318 Q240 260 262 205 M232 290 Q222 280 210 282" fill="none" stroke="#2F5E4B" stroke-width="4" stroke-linecap="round"/>
+        <path d="M160 210 Q158 130 205 110 Q215 40 250 40 Q290 45 292 115 Q320 140 318 210 Z" fill="#A8D8C2"/>
+        <path d="M222 210 Q222 140 262 122 Q300 128 312 165 Q320 190 318 210 Z" fill="#5FB592"/>
+      </g>
+      <!-- bushes left -->
+      <g>
+        <path d="M150 318 Q150 280 180 278 Q205 278 208 318 Z" fill="#5FB592"/>
+        <path d="M195 318 Q198 290 222 290 Q246 292 246 318 Z" fill="#3E8F6C"/>
+        <path d="M250 318 Q252 300 270 298 Q290 300 290 318 Z" fill="#A8D8C2"/>
+        <g stroke="#2F5E4B" stroke-width="3" stroke-linecap="round"><path d="M240 318 L228 280 M240 318 L250 284 M228 300 l-10-4 M248 300 l9-5"/></g>
+      </g>
+      <!-- car -->
+      <g class="car"><g transform="translate(470 196)">
+        <path d="M0 70 Q0 52 20 48 L82 38 Q122 6 170 3 L238 3 Q282 6 318 40 L370 48 Q394 52 396 74 L396 92 Q396 102 386 102 L10 102 Q0 102 0 92 Z" fill="#FFB33D"/>
+        <path d="M0 84 H396 V92 Q396 102 386 102 L10 102 Q0 102 0 92 Z" fill="#F99A06"/>
+        <path d="M100 42 Q132 14 168 11 L196 11 L196 44 Z" fill="#DDF1F7"/>
+        <path d="M206 11 L238 11 Q274 13 300 44 L206 44 Z" fill="#DDF1F7"/>
+        <!-- driver -->
+        <path d="M232 44 Q232 30 246 30 Q260 30 260 44 Z" fill="#111"/>
+        <circle cx="246" cy="22" r="8.5" fill="#E9B98F"/>
+        <path d="M236 19 Q238 10 247 10 Q256 10 257 18 L263 19 L237 20 Z" fill="#111"/>
+        <path d="M244 13 h5" stroke="#FFB33D" stroke-width="2"/>
+        <path d="M201 48 V96" stroke="#F99A06" stroke-width="2"/>
+        <rect x="158" y="56" width="18" height="4" rx="2" fill="#F99A06"/>
+        <rect x="262" y="56" width="18" height="4" rx="2" fill="#F99A06"/>
+        <text x="118" y="80" text-anchor="middle" font-family="Inter,sans-serif" font-weight="700" font-size="22" fill="#D18105" opacity=".9">SOS</text>
+        <rect x="382" y="58" width="13" height="9" rx="3" fill="#FFF5DA"/>
+        <rect x="0" y="60" width="8" height="12" rx="2" fill="#E5484D"/>
+        <g><circle cx="82" cy="102" r="27" fill="#2A2A2A"/><circle cx="82" cy="102" r="14" fill="#D9D9D6"/><circle cx="82" cy="102" r="5" fill="#9A9A95"/></g>
+        <g><circle cx="312" cy="102" r="27" fill="#2A2A2A"/><circle cx="312" cy="102" r="14" fill="#D9D9D6"/><circle cx="312" cy="102" r="5" fill="#9A9A95"/></g>
+      </g></g>
+      <!-- bushes right -->
+      <g>
+        <path d="M800 318 Q820 270 870 280 Q850 300 860 318 Z" fill="#3E8F6C"/>
+        <path d="M850 318 Q870 250 925 262 Q900 290 915 318 Z" fill="#5FB592"/>
+        <path d="M900 318 Q915 280 945 282 L945 318 Z" fill="#A8D8C2"/>
+      </g>
+      <!-- ground -->
+      <rect x="110" y="316" width="840" height="7" rx="3.5" fill="#FFB33D"/>
+    </svg>
+  </div>
+</section>
+
+<!-- SERVICIOS -->
+<section id="servicios">
+  <div class="wrap">
+    <div class="head rv">
+      <span class="pill">Nuestros servicios</span>
+      <h2>Cuatro soluciones, un solo contacto</h2>
+      <p>Logística, delivery, almacén y choferes de reemplazo en Lima. Elige lo que necesitas y cotiza directamente por WhatsApp.</p>
+    </div>
+    <div class="cards">
+      <!-- Logística -->
+      <article class="card big rv">
+        <div class="mock">
+          <svg viewBox="0 0 400 250" preserveAspectRatio="xMidYMid slice" style="width:100%;height:100%">
+            <rect width="400" height="250" class="t-mapbg"/>
+            <g class="t-road" stroke-width="10"><path d="M0 60 H400 M0 150 H400 M0 220 H400 M70 0 V250 M180 0 V250 M300 0 V250"/></g>
+            <g class="t-road" stroke-width="5"><path d="M0 105 H400 M240 0 V250 M120 0 V250 M360 0 V250"/></g>
+            <rect x="190" y="160" width="100" height="50" rx="6" class="t-park"/>
+            <rect x="80" y="70" width="30" height="70" rx="6" class="t-park"/>
+            <path d="M120 200 V150 H240 V105 H300 V60" fill="none" stroke="#FFB33D" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 0"/>
+            <circle cx="120" cy="200" r="9" class="t-ink"/><circle cx="120" cy="200" r="4" class="t-surface"/>
+            <circle cx="300" cy="60" r="16" fill="#FFB33D" opacity=".25"/><circle cx="300" cy="60" r="8" fill="#FFB33D"/>
+          </svg>
+          <span class="tag-float" style="left:16px;top:16px"><span class="dot" style="background:#FFB33D"></span>SOS Logística · Lima</span>
+        </div>
+        <div class="card-b">
+          <h3>SOS Logística</h3>
+          <p>Te apoyamos con el movimiento de tu mercadería en Lima. Cuéntanos qué necesitas trasladar y armamos la solución contigo.</p>
+          <a class="wa-link" href="#" data-msg="Hola SOS Conductores, quisiera información sobre el servicio SOS Logística.">Cotizar logística<svg><use href="#i-arrow"/></svg></a>
+        </div>
+      </article>
+      <!-- Delivery -->
+      <article class="card big rv">
+        <div class="mock">
+          <div class="ui" style="width:78%;max-width:300px;padding:16px">
+            <div class="ui-row" style="justify-content:space-between;margin-bottom:14px"><span class="t">Nuevo envío</span><span class="s">SOS Delivery</span></div>
+            <div class="ui-row" style="margin-bottom:10px"><span class="dot" style="border:3px solid #FFB33D;background:var(--surface)"></span><div><div class="s">Punto de recojo</div><div style="font-weight:500">Tu dirección</div></div></div>
+            <div style="border-left:2px dashed var(--line-2);height:14px;margin:-6px 0 4px 4px"></div>
+            <div class="ui-row" style="margin-bottom:16px"><span class="dot" style="background:var(--ink)"></span><div><div class="s">Destino</div><div style="font-weight:500">Dirección de entrega</div></div></div>
+            <div class="bt">Coordinar por WhatsApp</div>
+          </div>
+        </div>
+        <div class="card-b">
+          <h3>SOS Delivery</h3>
+          <p>Envíos y entregas para tu negocio o para ti. Escríbenos con el punto de recojo y el destino para coordinar.</p>
+          <a class="wa-link" href="#" data-msg="Hola SOS Conductores, quisiera información sobre el servicio SOS Delivery.">Cotizar delivery<svg><use href="#i-arrow"/></svg></a>
+        </div>
+      </article>
+      <!-- Almacén -->
+      <article class="card rv">
+        <div class="mock">
+          <svg viewBox="0 0 260 200" style="height:85%">
+            <g class="t-shelf" stroke-width="6" stroke-linecap="round"><path d="M30 190V20M230 190V20M30 70H230M30 125H230M30 185H230"/></g>
+            <rect x="45" y="32" width="46" height="36" rx="4" fill="#FFB33D"/><path d="M68 32v12" stroke="#D18105" stroke-width="4"/>
+            <rect x="100" y="42" width="34" height="26" rx="4" fill="#FFCF85"/>
+            <rect x="160" y="36" width="52" height="32" rx="4" fill="#FFB33D"/>
+            <rect x="52" y="93" width="38" height="30" rx="4" fill="#FFCF85"/>
+            <rect x="140" y="85" width="56" height="38" rx="4" fill="#FFB33D"/><path d="M168 85v12" stroke="#D18105" stroke-width="4"/>
+            <rect x="70" y="145" width="58" height="38" rx="4" fill="#FFB33D"/>
+            <rect x="150" y="153" width="36" height="30" rx="4" fill="#FFCF85"/>
+          </svg>
+        </div>
+        <div class="card-b">
+          <h3>SOS Almacén</h3>
+          <p>Espacio para guardar tu mercadería. Consúltanos por disponibilidad y condiciones.</p>
+          <a class="wa-link" href="#" data-msg="Hola SOS Conductores, quisiera información sobre el servicio SOS Almacén.">Cotizar almacén<svg><use href="#i-arrow"/></svg></a>
+        </div>
+      </article>
+      <!-- Choferes -->
+      <article class="card rv">
+        <div class="mock">
+          <div class="ui" style="width:84%;padding:14px">
+            <div class="ui-row" style="margin-bottom:12px"><img src="assets/brand/svg/sos-icono-app.svg" alt="" style="width:34px;height:34px;border-radius:50%"><div><div class="t">Chofer de reemplazo</div><div class="s">SOS Choferes</div></div></div>
+            <div class="ui-row" style="gap:8px;margin-bottom:8px"><svg style="width:16px;height:16px;color:#D18105"><use href="#i-check"/></svg><span>Manejamos tu vehículo</span></div>
+            <div class="ui-row" style="gap:8px;margin-bottom:14px"><svg style="width:16px;height:16px;color:#D18105"><use href="#i-check"/></svg><span>Tú llegas seguro a casa</span></div>
+            <div class="bt" style="background:var(--ink);color:var(--bg)">Pedir un chofer</div>
+          </div>
+        </div>
+        <div class="card-b">
+          <h3>SOS Choferes</h3>
+          <p>¿Cansado o tomaste? Un chofer de reemplazo maneja tu propio vehículo y te lleva a casa.</p>
+          <a class="wa-link" href="#" data-msg="Hola SOS Conductores, necesito un chofer de reemplazo.">Pedir un chofer<svg><use href="#i-arrow"/></svg></a>
+        </div>
+      </article>
+      <!-- Siempre abiertos -->
+      <article class="card wide rv">
+        <div class="mock">
+          <div class="ui" style="width:84%;padding:8px 14px">
+            <div class="ui-row" style="padding:10px 0;border-bottom:1px solid var(--line)"><span class="dot" style="background:#25D366"></span><div style="flex:1"><div class="t">Siempre abiertos</div><div class="s">Escríbenos a cualquier hora</div></div></div>
+            <div class="ui-row" style="padding:10px 0;border-bottom:1px solid var(--line)"><svg style="width:16px;height:16px;color:#D18105"><use href="#i-phone"/></svg><div style="flex:1"><div class="t">997 966 432</div><div class="s">Llamadas y WhatsApp</div></div></div>
+            <div class="ui-row" style="padding:10px 0"><svg style="width:16px;height:16px;color:#D18105"><use href="#i-pin"/></svg><div style="flex:1"><div class="t">Lima, Perú</div><div class="s">Zona de atención</div></div></div>
+          </div>
+        </div>
+        <div class="card-b">
+          <h3>Atención siempre abierta</h3>
+          <p>Un solo número para todos los servicios. Llámanos o escríbenos cuando lo necesites.</p>
+          <a href="tel:+51997966432">Llamar ahora<svg><use href="#i-arrow"/></svg></a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- CÓMO SOLICITAR -->
+<section style="padding-top:24px">
+  <div class="wrap">
+    <div class="head rv">
+      <span class="pill">Cómo funciona</span>
+      <h2>Solicita tu servicio en 3 pasos</h2>
+      <p>Desde tu celular y sin vueltas: escríbenos, cuéntanos qué necesitas y coordinamos.</p>
+    </div>
+    <div class="steps">
+      <div class="step rv"><div class="lab"><b>01</b>Escríbenos</div><h3>Contáctanos por WhatsApp o llamada</h3><p>Escríbenos o llámanos al 997 966 432 indicando el servicio que necesitas: logística, delivery, almacén o chofer.</p></div>
+      <div class="step rv"><div class="lab"><b>02</b>Detalles</div><h3>Cuéntanos qué necesitas</h3><p>Dirección, horario, tipo de carga o vehículo. Con esa información preparamos tu cotización.</p></div>
+      <div class="step rv"><div class="lab"><b>03</b>Coordinación</div><h3>Confirmamos y nos ponemos en marcha</h3><p>Aceptas la propuesta y coordinamos el servicio contigo de principio a fin.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- NOSOTROS -->
+<section id="nosotros" style="text-align:center">
+  <div class="wrap">
+    <div class="rv">
+      <span class="pill">Sobre nosotros</span>
+      <h2 style="font-size:clamp(32px,4.6vw,52px);margin:16px auto 14px;max-width:720px">Una sola marca para mover, guardar y conducir</h2>
+      <p style="color:var(--muted);max-width:600px;margin:0 auto 28px">SOS Conductores (también presente en redes como SOS Logistics) es una empresa limeña con cuatro líneas de servicio y un compromiso claro con la seguridad vial: preferimos que llegues bien a que llegues rápido.</p>
+      <div class="ctas">
+        <a class="btn btn-out" href="#por-que">Conoce más</a>
+        <a class="btn btn-pri wa-link" href="#" data-msg="Hola SOS Conductores, quisiera solicitar una cotización.">Cotizar ahora</a>
+      </div>
+    </div>
+    <div class="panel rv">
+      <div class="panel-l">
+        <div class="top"><h4>Así nos contactas</h4><span class="chip">WhatsApp · 997 966 432</span></div>
+        <div class="chat">
+          <div class="chat-h"><img src="assets/brand/svg/sos-icono-app.svg" alt=""><div><b>SOS Conductores</b><small>WhatsApp</small></div></div>
+          <div class="chat-b">
+            <div class="msg me">Hola, necesito un chofer de reemplazo para esta noche. Estoy en Miraflores.</div>
+            <div class="msg them">¡Hola! Claro que sí. Indícanos la hora y la dirección de destino para coordinar.</div>
+            <div class="msg me">A las 11 p. m., voy a Surco. ¡Gracias!</div>
+          </div>
+          <div class="chat-f"><span>Escribe un mensaje</span><i><svg><use href="#i-wa"/></svg></i></div>
+        </div>
+        <p class="chat-note">Conversación de ejemplo</p>
+      </div>
+      <div class="panel-r">
+        <div class="kpi"><small>Líneas de servicio</small><div class="kpi-row"><b>4</b><em>Un solo contacto</em></div></div>
+        <div class="kpi"><small>Horario de atención</small><div class="kpi-row"><b>Siempre</b><em>Abiertos</em></div></div>
+        <div class="kpi"><small>Zona de atención</small><div class="kpi-row"><b>Lima</b><em>Perú</em></div></div>
+        <div class="kpi"><small>Canal principal</small><div class="kpi-row"><b>WhatsApp</b><em>Directo</em></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- POR QUÉ ELEGIRNOS -->
+<section class="tinted" id="por-que">
+  <div class="wrap">
+    <div class="head rv">
+      <span class="pill" style="background:var(--surface)">¿Por qué elegirnos?</span>
+      <h2>Confianza, disponibilidad y atención directa</h2>
+      <p>Lo que nos diferencia es simple: estamos cuando nos necesitas y hablas directamente con nosotros.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why rv"><div class="ics"><svg><use href="#i-clock"/></svg></div><h3>Siempre abiertos</h3><p>Escríbenos o llámanos a la hora que sea. Coordinamos tu servicio sin complicaciones.</p><div class="who"><img src="assets/brand/svg/sos-icono-app.svg" alt=""><div><b>Disponibilidad</b><small>Todos los servicios</small></div></div></div>
+      <div class="why rv"><div class="ics"><svg><use href="#i-check"/></svg></div><h3>Cuatro servicios, un contacto</h3><p>Logística, delivery, almacén y choferes con un solo proveedor y un solo número.</p><div class="who"><img src="assets/brand/svg/sos-icono-app.svg" alt=""><div><b>Todo en uno</b><small>997 966 432</small></div></div></div>
+      <div class="why rv"><div class="ics"><svg><use href="#i-wa"/></svg></div><h3>Atención por WhatsApp</h3><p>Cotiza desde tu celular, sin formularios largos ni intermediarios.</p><div class="who"><img src="assets/brand/svg/sos-icono-app.svg" alt=""><div><b>Contacto directo</b><small>Respuesta por chat</small></div></div></div>
+      <div class="why rv"><div class="ics"><svg><use href="#i-star"/></svg></div><h3>Enfoque en seguridad vial</h3><p>Promovemos una conducción responsable: si no estás en condiciones, no manejes. Nosotros lo hacemos por ti.</p><div class="who"><img src="assets/brand/svg/sos-icono-app.svg" alt=""><div><b>Seguridad primero</b><small>SOS Choferes</small></div></div></div>
+      <div class="why rv"><div class="ics"><svg><use href="#i-pin"/></svg></div><h3>Atención en Lima</h3><p>Trabajamos en Lima. Si tu servicio involucra otra zona, consúltanos y te confirmamos.</p><div class="who"><img src="assets/brand/svg/sos-icono-app.svg" alt=""><div><b>Cobertura</b><small>Lima, Perú</small></div></div></div>
+      <div class="why rv"><div class="ics"><svg><use href="#i-arrow"/></svg></div><h3>Cotización a tu medida</h3><p>Nos cuentas qué necesitas y te respondemos con una propuesta según tu solicitud.</p><div class="who"><img src="assets/brand/svg/sos-icono-app.svg" alt=""><div><b>Sin vueltas</b><small>Cotiza por WhatsApp</small></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="wrap">
+    <div class="head rv">
+      <span class="pill">Preguntas frecuentes</span>
+      <h2>Preguntas frecuentes</h2>
+      <p>¿Tienes dudas? Aquí respondemos lo más consultado. Si no encuentras tu respuesta, escríbenos.</p>
+    </div>
+    <div class="faq-grid">
+      <ul class="cats rv" id="cats">
+        <li><button class="on" data-cat="all">Todas</button></li>
+        <li><button data-cat="general">Servicios</button></li>
+        <li><button data-cat="chofer">Chofer de reemplazo</button></li>
+        <li><button data-cat="cotizacion">Cotización</button></li>
+        <li><button data-cat="cobertura">Cobertura y horario</button></li>
+      </ul>
+      <div class="qa rv" id="qa">
+        <details data-cat="chofer" open><summary>¿Qué es un chofer de reemplazo?<span class="pm"><svg><use href="#i-plus"/></svg></span></summary><p>Es un conductor que maneja tu propio vehículo cuando tú no estás en condiciones de hacerlo, por ejemplo si estás cansado o tomaste. Así llegas a tu destino con tu carro y de forma segura.</p></details>
+        <details data-cat="chofer"><summary>¿Cuándo conviene pedir un chofer?<span class="pm"><svg><use href="#i-plus"/></svg></span></summary><p>Cuando tomaste, cuando te sientes agotado tras la jornada o en viajes largos. La visibilidad nocturna y el cansancio aumentan el riesgo: si no estás seguro, no te arriesgues y llámanos.</p></details>
+        <details data-cat="general"><summary>¿Qué servicios ofrecen?<span class="pm"><svg><use href="#i-plus"/></svg></span></summary><p>Ofrecemos cuatro servicios: SOS Logística, SOS Delivery, SOS Almacén y SOS Choferes (chofer de reemplazo).</p></details>
+        <details data-cat="general"><summary>¿Puedo contratar más de un servicio?<span class="pm"><svg><use href="#i-plus"/></svg></span></summary><p>Sí. Con nosotros tienes un solo contacto para todos los servicios. Cuéntanos qué necesitas y lo coordinamos.</p></details>
+        <details data-cat="cotizacion"><summary>¿Cómo solicito una cotización?<span class="pm"><svg><use href="#i-plus"/></svg></span></summary><p>Escríbenos por WhatsApp al 997 966 432 indicando el servicio, la dirección y el horario. Con esos datos te enviamos la cotización.</p></details>
+        <details data-cat="cotizacion"><summary>¿Cuánto cuesta el servicio?<span class="pm"><svg><use href="#i-plus"/></svg></span></summary><p>Te enviamos la cotización según los detalles de tu solicitud. Escríbenos y te respondemos por WhatsApp.</p></details>
+        <details data-cat="cobertura"><summary>¿En qué zonas trabajan?<span class="pm"><svg><use href="#i-plus"/></svg></span></summary><p>Atendemos en Lima. Para recorridos fuera de la ciudad o casos especiales, consúltanos y te confirmamos la disponibilidad.</p></details>
+        <details data-cat="cobertura"><summary>¿En qué horario atienden?<span class="pm"><svg><use href="#i-plus"/></svg></span></summary><p>Estamos siempre abiertos. Puedes escribirnos por WhatsApp o llamarnos cuando lo necesites.</p></details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COBERTURA + CONTACTO -->
+<section style="padding-top:24px">
+  <div class="wrap cc-grid">
+    <div class="box rv" id="cobertura">
+      <span class="pill">Cobertura</span>
+      <h3>Atendemos en Lima, Perú</h3>
+      <p>Si tu servicio involucra otra zona o un recorrido especial, consúltanos y te confirmamos la disponibilidad.</p>
+      <div class="map">
+        <iframe title="Mapa de Lima, Perú" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Lima,+Per%C3%BA&z=11&output=embed"></iframe>
+        <span class="tag-float"><span class="dot" style="background:#FFB33D"></span>Zona de atención: Lima</span>
+      </div>
+      <ul class="list">
+        <li><svg><use href="#i-pin"/></svg>Lima, Perú</li>
+        <li><svg><use href="#i-clock"/></svg>Siempre abiertos</li>
+      </ul>
+    </div>
+    <div class="box rv" id="contacto">
+      <span class="pill">Contacto</span>
+      <h3>Solicita tu cotización</h3>
+      <p>Elige un canal o completa el formulario: se abrirá WhatsApp con tu mensaje listo para enviar.</p>
+      <div class="chan">
+        <a class="wa-link" href="#" data-msg="Hola SOS Conductores, quisiera solicitar una cotización."><span class="ic wa"><svg><use href="#i-wa"/></svg></span><span><small>WhatsApp</small><b>+51 997 966 432</b></span></a>
+        <a href="mailto:administracion@sosconductores.com"><span class="ic"><svg><use href="#i-mail"/></svg></span><span><small>Correo</small><b>administracion@sosconductores.com</b></span></a>
+      </div>
+      <form id="quoteForm" novalidate>
+        <div class="row2">
+          <div class="field"><label for="f-name">Nombre</label><input id="f-name" name="name" autocomplete="name" placeholder="Tu nombre"></div>
+          <div class="field"><label for="f-svc">Servicio</label><select id="f-svc" name="svc"><option>SOS Logística</option><option>SOS Delivery</option><option>SOS Almacén</option><option>SOS Choferes (chofer de reemplazo)</option><option>Varios servicios</option></select></div>
+        </div>
+        <div class="field"><label for="f-zone">Distrito o zona</label><input id="f-zone" name="zone" placeholder="Ej.: Miraflores"></div>
+        <div class="field"><label for="f-msg">¿Qué necesitas?</label><textarea id="f-msg" name="msg" placeholder="Fecha, horario y detalles del servicio"></textarea></div>
+        <button class="btn btn-pri" type="submit"><svg><use href="#i-wa"/></svg>Enviar por WhatsApp</button>
+        <p class="note">No guardamos tus datos: el mensaje se envía desde tu WhatsApp.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta">
+  <svg class="bg" viewBox="0 0 1280 520" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <defs>
+      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1A1F1C"/><stop offset="1" stop-color="#0B0B0B"/></linearGradient>
+      <linearGradient id="road" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2A2A2A"/><stop offset="1" stop-color="#151515"/></linearGradient>
+    </defs>
+    <rect width="1280" height="520" fill="url(#sky)"/>
+    <g fill="#16211B">
+      <path d="M0 330 L40 180 L80 330 Z M60 330 L110 140 L160 330 Z M140 330 L190 200 L240 330 Z M220 330 L280 120 L340 330 Z M320 330 L370 190 L420 330 Z M400 330 L450 230 L500 330 Z M480 330 L530 260 L580 330 Z"/>
+      <path d="M1280 330 L1240 180 L1200 330 Z M1220 330 L1170 140 L1120 330 Z M1140 330 L1090 200 L1040 330 Z M1060 330 L1000 120 L940 330 Z M960 330 L910 190 L860 330 Z M880 330 L830 230 L780 330 Z M800 330 L750 260 L700 330 Z"/>
+    </g>
+    <rect y="328" width="1280" height="192" fill="#101511"/>
+    <path d="M600 330 L680 330 L1040 520 L240 520 Z" fill="url(#road)"/>
+    <g fill="#FFB33D"><path d="M637 340 h6 l2 14 h-10z"/><path d="M634 372 h12 l3 24 h-18z"/><path d="M629 420 h22 l5 40 h-32z"/><path d="M622 488 h36 l5 32 h-46z"/></g>
+    <g fill="#FFB33D" opacity=".18"><ellipse cx="640" cy="330" rx="140" ry="18"/></g>
+  </svg>
+  <div class="wrap">
+    <h2 class="rv">SOS <em class="k">Conductores</em>&nbsp;– Si no puedes manejar, nosotros sí</h2>
+    <p class="rv">Escríbenos por WhatsApp o llámanos. Estamos siempre abiertos para llevarte seguro a casa.</p>
+    <div class="ctas rv">
+      <a class="btn btn-white" href="tel:+51997966432"><svg><use href="#i-phone"/></svg>Llamar 997 966 432</a>
+      <a class="btn btn-pri wa-link" href="#" data-msg="Hola SOS Conductores, necesito un chofer de reemplazo."><svg><use href="#i-wa"/></svg>Pedir un chofer</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap ft">
+    <div>
+      <a href="#inicio" aria-label="SOS Conductores"><img src="assets/brand/svg/sos-fondo-oscuro.svg" alt="SOS Conductores" style="width:170px;height:auto"></a>
+      <p class="tagline">Llega seguro. <em>Siempre abiertos.</em></p>
+    </div>
+    <div><h4>Servicios</h4><ul><li><a href="#servicios">SOS Logística</a></li><li><a href="#servicios">SOS Delivery</a></li><li><a href="#servicios">SOS Almacén</a></li><li><a href="#servicios">SOS Choferes</a></li></ul></div>
+    <div><h4>Empresa</h4><ul><li><a href="#nosotros">Nosotros</a></li><li><a href="#por-que">¿Por qué elegirnos?</a></li><li><a href="#cobertura">Cobertura</a></li><li><a href="#faq">Preguntas frecuentes</a></li></ul></div>
+    <div><h4>Contacto</h4><ul><li><a href="tel:+51997966432">997 966 432</a></li><li><a href="mailto:administracion@sosconductores.com">administracion@<wbr>sosconductores.com</a></li><li><a href="https://www.facebook.com/soslogistics.peru" target="_blank" rel="noopener">Facebook</a></li><li>Lima, Perú</li></ul></div>
+  </div>
+  <div class="ft-bar"><div class="wrap"><span>© <span id="yr">2026</span> SOS Conductores. Todos los derechos reservados.</span><span>Si tomaste, no manejes.</span></div></div>
+</footer>
+
+</div><!-- /page -->
+
+<a class="fab wa-link" href="#" data-msg="Hola SOS Conductores, quisiera hacer una consulta." aria-label="Escríbenos por WhatsApp"><svg><use href="#i-wa"/></svg></a>
+<div class="mbar">
+  <a class="btn btn-out" href="tel:+51997966432"><svg><use href="#i-phone"/></svg>Llamar</a>
+  <a class="btn btn-pri wa-link" href="#" data-msg="Hola SOS Conductores, quisiera solicitar una cotización."><svg><use href="#i-wa"/></svg>WhatsApp</a>
+</div>
+
+<script>
+(function(){
+  var WA='51997966432';
+  var waUrl=function(m){return 'https://wa.me/'+WA+'?text='+encodeURIComponent(m);};
+  document.querySelectorAll('.wa-link').forEach(function(a){
+    a.href=waUrl(a.dataset.msg||'Hola SOS Conductores');a.target='_blank';a.rel='noopener';
+  });
+
+  // Theme toggle (light/dark), remembers choice, follows system until chosen
+  var root=document.documentElement, tbtn=document.getElementById('themeBtn'), mq=window.matchMedia('(prefers-color-scheme: dark)');
+  var isDark=function(){return root.classList.contains('theme-dark');};
+  var sync=function(){tbtn.setAttribute('aria-label',isDark()?'Cambiar a modo claro':'Cambiar a modo oscuro');var m=document.querySelector('meta[name=theme-color]');if(m)m.content=isDark()?'#0E0E0D':'#FFFFFF';};
+  var apply=function(dark){root.setAttribute('data-theme',dark?'dark':'light');root.classList.toggle('theme-dark',dark);try{localStorage.setItem('sos-theme',dark?'dark':'light')}catch(e){}sync();};
+  sync();
+  mq.addEventListener&&mq.addEventListener('change',function(e){if(!root.hasAttribute('data-theme')){root.classList.toggle('theme-dark',e.matches);sync();}});
+  tbtn.addEventListener('click',function(){
+    var next=!isDark();
+    var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if(!document.startViewTransition||reduce){apply(next);return;}
+    var r=tbtn.getBoundingClientRect(),x=r.left+r.width/2,y=r.top+r.height/2;
+    var rad=Math.hypot(Math.max(x,innerWidth-x),Math.max(y,innerHeight-y));
+    var vt=document.startViewTransition(function(){apply(next);});
+    vt.ready.then(function(){
+      document.documentElement.animate({clipPath:['circle(0px at '+x+'px '+y+'px)','circle('+rad+'px at '+x+'px '+y+'px)']},{duration:450,easing:'cubic-bezier(.23,1,.32,1)',pseudoElement:'::view-transition-new(root)'});
+    }).catch(function(){});
+  });
+
+  var burger=document.getElementById('burger'),menu=document.getElementById('menu');
+  burger.addEventListener('click',function(){var o=menu.classList.toggle('open');burger.setAttribute('aria-expanded',o);});
+  var closeMenu=function(){menu.classList.remove('open');burger.setAttribute('aria-expanded','false');};
+  menu.querySelectorAll('a').forEach(function(a){a.addEventListener('click',closeMenu);});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeMenu();});
+  document.addEventListener('click',function(e){if(menu.classList.contains('open')&&!menu.contains(e.target)&&!burger.contains(e.target))closeMenu();});
+
+  // Active nav link
+  var links=[].slice.call(menu.querySelectorAll('a'));
+  var secs=links.map(function(a){return document.querySelector(a.getAttribute('href'));});
+  var setActive=function(){
+    var y=window.scrollY+120,idx=0;
+    secs.forEach(function(s,i){if(s&&s.getBoundingClientRect().top+window.scrollY<=y)idx=i;});
+    links.forEach(function(a,i){a.classList.toggle('on',i===idx);});
+  };
+  window.addEventListener('scroll',setActive,{passive:true});setActive();
+
+  // FAQ categories
+  var cats=document.getElementById('cats');
+  cats.addEventListener('click',function(e){
+    var b=e.target.closest('button');if(!b)return;
+    cats.querySelectorAll('button').forEach(function(x){x.classList.toggle('on',x===b);});
+    var n=0;
+    document.querySelectorAll('#qa details').forEach(function(d){
+      var show=b.dataset.cat==='all'||d.dataset.cat===b.dataset.cat;
+      d.hidden=!show; d.classList.remove('show');
+      if(show){void d.offsetWidth; d.style.animationDelay=(n++*40)+'ms'; d.classList.add('show');}
+    });
+  });
+
+  // Form -> WhatsApp
+  var form=document.getElementById('quoteForm');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();var f=form.elements,name=f.name.value.trim();
+    if(!name){f.name.classList.remove('bad');void f.name.offsetWidth;f.name.classList.add('bad');f.name.focus();return;}
+    f.name.classList.remove('bad');
+    var l=['Hola SOS Conductores, soy '+name+'.','Quisiera cotizar: '+f.svc.value+'.'];
+    if(f.zone.value.trim())l.push('Zona: '+f.zone.value.trim()+'.');
+    if(f.msg.value.trim())l.push('Detalle: '+f.msg.value.trim());
+    window.open(waUrl(l.join('\n')),'_blank','noopener');
+  });
+
+  form.elements.name.addEventListener('input',function(){this.classList.remove('bad');});
+  document.getElementById('yr').textContent=new Date().getFullYear();
+
+  var els=document.querySelectorAll('.rv');
+  // Stagger siblings that reveal together (60ms apart, capped at 300ms)
+  els.forEach(function(el){
+    var sib=[].filter.call(el.parentElement.children,function(c){return c.classList.contains('rv');});
+    var i=sib.indexOf(el); if(i>0) el.style.setProperty('--d',Math.min(i*60,300)+'ms');
+  });
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}});},{threshold:.12,rootMargin:'0px 0px -40px 0px'});
+    els.forEach(function(el){io.observe(el);});
+  } else els.forEach(function(el){el.classList.add('in');});
+})();
+</script>
+</body>
+</html>

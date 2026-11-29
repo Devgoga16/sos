@@ -1,0 +1,103 @@
+---
+import { sitio } from '../data/sitio';
+---
+<section id="servicios">
+  <div class="wrap">
+    <div class="head rv">
+      <span class="pill">Nuestros servicios</span>
+      <h2>Cuatro soluciones, un solo contacto</h2>
+      <p>Logística, delivery, almacén y choferes de reemplazo en Lima. Elige lo que necesitas y cotiza directamente por WhatsApp.</p>
+    </div>
+    <div class="cards">
+      <!-- Logística -->
+      <article class="card big rv">
+        <div class="mock">
+          <svg viewBox="0 0 400 250" preserveAspectRatio="xMidYMid slice" style="width:100%;height:100%">
+            <rect width="400" height="250" class="t-mapbg"/>
+            <g class="t-road" stroke-width="10"><path d="M0 60 H400 M0 150 H400 M0 220 H400 M70 0 V250 M180 0 V250 M300 0 V250"/></g>
+            <g class="t-road" stroke-width="5"><path d="M0 105 H400 M240 0 V250 M120 0 V250 M360 0 V250"/></g>
+            <rect x="190" y="160" width="100" height="50" rx="6" class="t-park"/>
+            <rect x="80" y="70" width="30" height="70" rx="6" class="t-park"/>
+            <path d="M120 200 V150 H240 V105 H300 V60" fill="none" stroke="#FFB33D" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 0"/>
+            <circle cx="120" cy="200" r="9" class="t-ink"/><circle cx="120" cy="200" r="4" class="t-surface"/>
+            <circle cx="300" cy="60" r="16" fill="#FFB33D" opacity=".25"/><circle cx="300" cy="60" r="8" fill="#FFB33D"/>
+          </svg>
+          <span class="tag-float" style="left:16px;top:16px"><span class="dot" style="background:#FFB33D"></span>SOS Logística · Lima</span>
+        </div>
+        <div class="card-b">
+          <h3>SOS Logística</h3>
+          <p>Te apoyamos con el movimiento de tu mercadería en Lima. Cuéntanos qué necesitas trasladar y armamos la solución contigo.</p>
+          <a class="wa-link" href="#" data-msg="Hola SOS Conductores, quisiera información sobre el servicio SOS Logística.">Cotizar logística<svg><use href="#i-arrow"/></svg></a>
+        </div>
+      </article>
+      <!-- Delivery -->
+      <article class="card big rv">
+        <div class="mock">
+          <div class="ui" style="width:78%;max-width:300px;padding:16px">
+            <div class="ui-row" style="justify-content:space-between;margin-bottom:14px"><span class="t">Nuevo envío</span><span class="s">SOS Delivery</span></div>
+            <div class="ui-row" style="margin-bottom:10px"><span class="dot" style="border:3px solid #FFB33D;background:var(--surface)"></span><div><div class="s">Punto de recojo</div><div style="font-weight:500">Tu dirección</div></div></div>
+            <div style="border-left:2px dashed var(--line-2);height:14px;margin:-6px 0 4px 4px"></div>
+            <div class="ui-row" style="margin-bottom:16px"><span class="dot" style="background:var(--ink)"></span><div><div class="s">Destino</div><div style="font-weight:500">Dirección de entrega</div></div></div>
+            <div class="bt">Coordinar por WhatsApp</div>
+          </div>
+        </div>
+        <div class="card-b">
+          <h3>SOS Delivery</h3>
+          <p>Envíos y entregas para tu negocio o para ti. Escríbenos con el punto de recojo y el destino para coordinar.</p>
+          <a class="wa-link" href="#" data-msg="Hola SOS Conductores, quisiera información sobre el servicio SOS Delivery.">Cotizar delivery<svg><use href="#i-arrow"/></svg></a>
+        </div>
+      </article>
+      <!-- Almacén -->
+      <article class="card rv">
+        <div class="mock">
+          <svg viewBox="0 0 260 200" style="height:85%">
+            <g class="t-shelf" stroke-width="6" stroke-linecap="round"><path d="M30 190V20M230 190V20M30 70H230M30 125H230M30 185H230"/></g>
+            <rect x="45" y="32" width="46" height="36" rx="4" fill="#FFB33D"/><path d="M68 32v12" stroke="#D18105" stroke-width="4"/>
+            <rect x="100" y="42" width="34" height="26" rx="4" fill="#FFCF85"/>
+            <rect x="160" y="36" width="52" height="32" rx="4" fill="#FFB33D"/>
+            <rect x="52" y="93" width="38" height="30" rx="4" fill="#FFCF85"/>
+            <rect x="140" y="85" width="56" height="38" rx="4" fill="#FFB33D"/><path d="M168 85v12" stroke="#D18105" stroke-width="4"/>
+            <rect x="70" y="145" width="58" height="38" rx="4" fill="#FFB33D"/>
+            <rect x="150" y="153" width="36" height="30" rx="4" fill="#FFCF85"/>
+          </svg>
+        </div>
+        <div class="card-b">
+          <h3>SOS Almacén</h3>
+          <p>Espacio para guardar tu mercadería. Consúltanos por disponibilidad y condiciones.</p>
+          <a class="wa-link" href="#" data-msg="Hola SOS Conductores, quisiera información sobre el servicio SOS Almacén.">Cotizar almacén<svg><use href="#i-arrow"/></svg></a>
+        </div>
+      </article>
+      <!-- Choferes -->
+      <article class="card rv">
+        <div class="mock">
+          <div class="ui" style="width:84%;padding:14px">
+            <div class="ui-row" style="margin-bottom:12px"><img src="/assets/brand/svg/sos-icono-app.svg" alt="" style="width:34px;height:34px;border-radius:50%"><div><div class="t">Chofer de reemplazo</div><div class="s">SOS Choferes</div></div></div>
+            <div class="ui-row" style="gap:8px;margin-bottom:8px"><svg style="width:16px;height:16px;color:#D18105"><use href="#i-check"/></svg><span>Manejamos tu vehículo</span></div>
+            <div class="ui-row" style="gap:8px;margin-bottom:14px"><svg style="width:16px;height:16px;color:#D18105"><use href="#i-check"/></svg><span>Tú llegas seguro a casa</span></div>
+            <div class="bt" style="background:var(--ink);color:var(--bg)">Pedir un chofer</div>
+          </div>
+        </div>
+        <div class="card-b">
+          <h3>SOS Choferes</h3>
+          <p>¿Cansado o tomaste? Un chofer de reemplazo maneja tu propio vehículo y te lleva a casa.</p>
+          <a class="wa-link" href="#" data-msg="Hola SOS Conductores, necesito un chofer de reemplazo.">Pedir un chofer<svg><use href="#i-arrow"/></svg></a>
+        </div>
+      </article>
+      <!-- Siempre abiertos -->
+      <article class="card wide rv">
+        <div class="mock">
+          <div class="ui" style="width:84%;padding:8px 14px">
+            <div class="ui-row" style="padding:10px 0;border-bottom:1px solid var(--line)"><span class="dot" style="background:#25D366"></span><div style="flex:1"><div class="t">Siempre abiertos</div><div class="s">Escríbenos a cualquier hora</div></div></div>
+            <div class="ui-row" style="padding:10px 0;border-bottom:1px solid var(--line)"><svg style="width:16px;height:16px;color:#D18105"><use href="#i-phone"/></svg><div style="flex:1"><div class="t">{sitio.telefono}</div><div class="s">Llamadas y WhatsApp</div></div></div>
+            <div class="ui-row" style="padding:10px 0"><svg style="width:16px;height:16px;color:#D18105"><use href="#i-pin"/></svg><div style="flex:1"><div class="t">Lima, Perú</div><div class="s">Zona de atención</div></div></div>
+          </div>
+        </div>
+        <div class="card-b">
+          <h3>Atención siempre abierta</h3>
+          <p>Un solo número para todos los servicios. Llámanos o escríbenos cuando lo necesites.</p>
+          <a href={sitio.telHref}>Llamar ahora<svg><use href="#i-arrow"/></svg></a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>

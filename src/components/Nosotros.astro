@@ -1,0 +1,37 @@
+---
+import { sitio } from '../data/sitio';
+---
+<section id="nosotros" style="text-align:center">
+  <div class="wrap">
+    <div class="rv">
+      <span class="pill">Sobre nosotros</span>
+      <h2 style="font-size:clamp(32px,4.6vw,52px);margin:16px auto 14px;max-width:720px">Una sola marca para mover, guardar y conducir</h2>
+      <p style="color:var(--muted);max-width:600px;margin:0 auto 28px">SOS Conductores (también presente en redes como SOS Logistics) es una empresa limeña con cuatro líneas de servicio y un compromiso claro con la seguridad vial: preferimos que llegues bien a que llegues rápido.</p>
+      <div class="ctas">
+        <a class="btn btn-out" href="#por-que">Conoce más</a>
+        <a class="btn btn-pri wa-link" href="#" data-msg="Hola SOS Conductores, quisiera solicitar una cotización.">Cotizar ahora</a>
+      </div>
+    </div>
+    <div class="panel rv">
+      <div class="panel-l">
+        <div class="top"><h4>Así nos contactas</h4><span class="chip">WhatsApp · {sitio.telefono}</span></div>
+        <div class="chat">
+          <div class="chat-h"><img src="/assets/brand/svg/sos-icono-app.svg" alt=""><div><b>SOS Conductores</b><small>WhatsApp</small></div></div>
+          <div class="chat-b">
+            <div class="msg me">Hola, necesito un chofer de reemplazo para esta noche. Estoy en Miraflores.</div>
+            <div class="msg them">¡Hola! Claro que sí. Indícanos la hora y la dirección de destino para coordinar.</div>
+            <div class="msg me">A las 11 p. m., voy a Surco. ¡Gracias!</div>
+          </div>
+          <div class="chat-f"><span>Escribe un mensaje</span><i><svg><use href="#i-wa"/></svg></i></div>
+        </div>
+        <p class="chat-note">Conversación de ejemplo</p>
+      </div>
+      <div class="panel-r">
+        <div class="kpi"><small>Líneas de servicio</small><div class="kpi-row"><b>4</b><em>Un solo contacto</em></div></div>
+        <div class="kpi"><small>Horario de atención</small><div class="kpi-row"><b>Siempre</b><em>Abiertos</em></div></div>
+        <div class="kpi"><small>Zona de atención</small><div class="kpi-row"><b>Lima</b><em>Perú</em></div></div>
+        <div class="kpi"><small>Canal principal</small><div class="kpi-row"><b>WhatsApp</b><em>Directo</em></div></div>
+      </div>
+    </div>
+  </div>
+</section>

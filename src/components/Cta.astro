@@ -1,0 +1,28 @@
+---
+import { sitio } from '../data/sitio';
+---
+<section class="cta">
+  <svg class="bg" viewBox="0 0 1280 520" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <defs>
+      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1A1F1C"/><stop offset="1" stop-color="#0B0B0B"/></linearGradient>
+      <linearGradient id="road" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2A2A2A"/><stop offset="1" stop-color="#151515"/></linearGradient>
+    </defs>
+    <rect width="1280" height="520" fill="url(#sky)"/>
+    <g fill="#16211B">
+      <path d="M0 330 L40 180 L80 330 Z M60 330 L110 140 L160 330 Z M140 330 L190 200 L240 330 Z M220 330 L280 120 L340 330 Z M320 330 L370 190 L420 330 Z M400 330 L450 230 L500 330 Z M480 330 L530 260 L580 330 Z"/>
+      <path d="M1280 330 L1240 180 L1200 330 Z M1220 330 L1170 140 L1120 330 Z M1140 330 L1090 200 L1040 330 Z M1060 330 L1000 120 L940 330 Z M960 330 L910 190 L860 330 Z M880 330 L830 230 L780 330 Z M800 330 L750 260 L700 330 Z"/>
+    </g>
+    <rect y="328" width="1280" height="192" fill="#101511"/>
+    <path d="M600 330 L680 330 L1040 520 L240 520 Z" fill="url(#road)"/>
+    <g fill="#FFB33D"><path d="M637 340 h6 l2 14 h-10z"/><path d="M634 372 h12 l3 24 h-18z"/><path d="M629 420 h22 l5 40 h-32z"/><path d="M622 488 h36 l5 32 h-46z"/></g>
+    <g fill="#FFB33D" opacity=".18"><ellipse cx="640" cy="330" rx="140" ry="18"/></g>
+  </svg>
+  <div class="wrap">
+    <h2 class="rv">SOS <em class="k">Conductores</em>&nbsp;– Si no puedes manejar, nosotros sí</h2>
+    <p class="rv">Escríbenos por WhatsApp o llámanos. Estamos siempre abiertos para llevarte seguro a casa.</p>
+    <div class="ctas rv">
+      <a class="btn btn-white" href={sitio.telHref}><svg><use href="#i-phone"/></svg>Llamar {sitio.telefono}</a>
+      <a class="btn btn-pri wa-link" href="#" data-msg="Hola SOS Conductores, necesito un chofer de reemplazo."><svg><use href="#i-wa"/></svg>Pedir un chofer</a>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,27 @@
+---
+import { categoriasFaq, preguntas } from '../data/faq';
+---
+<section id="faq">
+  <div class="wrap">
+    <div class="head rv">
+      <span class="pill">Preguntas frecuentes</span>
+      <h2>Preguntas frecuentes</h2>
+      <p>¿Tienes dudas? Aquí respondemos lo más consultado. Si no encuentras tu respuesta, escríbenos.</p>
+    </div>
+    <div class="faq-grid">
+      <ul class="cats rv" id="cats">
+        {categoriasFaq.map((c, i) => (
+          <li><button class={i === 0 ? 'on' : undefined} data-cat={c.id}>{c.label}</button></li>
+        ))}
+      </ul>
+      <div class="qa rv" id="qa">
+        {preguntas.map((q) => (
+          <details data-cat={q.cat} open={q.abierta}>
+            <summary>{q.pregunta}<span class="pm"><svg><use href="#i-plus" /></svg></span></summary>
+            <p>{q.respuesta}</p>
+          </details>
+        ))}
+      </div>
+    </div>
+  </div>
+</section>

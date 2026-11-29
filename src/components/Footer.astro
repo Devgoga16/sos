@@ -1,0 +1,15 @@
+---
+import { sitio } from '../data/sitio';
+---
+<footer>
+  <div class="wrap ft">
+    <div>
+      <a href="#inicio" aria-label="SOS Conductores"><img src="/assets/brand/svg/sos-fondo-oscuro.svg" alt="SOS Conductores" style="width:170px;height:auto"></a>
+      <p class="tagline">Llega seguro. <em>Siempre abiertos.</em></p>
+    </div>
+    <div><h4>Servicios</h4><ul><li><a href="#servicios">SOS Logística</a></li><li><a href="#servicios">SOS Delivery</a></li><li><a href="#servicios">SOS Almacén</a></li><li><a href="#servicios">SOS Choferes</a></li></ul></div>
+    <div><h4>Empresa</h4><ul><li><a href="#nosotros">Nosotros</a></li><li><a href="#por-que">¿Por qué elegirnos?</a></li><li><a href="#cobertura">Cobertura</a></li><li><a href="#faq">Preguntas frecuentes</a></li></ul></div>
+    <div><h4>Contacto</h4><ul><li><a href={sitio.telHref}>{sitio.telefono}</a></li><li><a href={`mailto:${sitio.correo}`}>{sitio.correo.split('@')[0]}@<wbr />{sitio.correo.split('@')[1]}</a></li><li><a href={sitio.facebook} target="_blank" rel="noopener">Facebook</a></li><li>Lima, Perú</li></ul></div>
+  </div>
+  <div class="ft-bar"><div class="wrap"><span>© <span id="yr">2026</span> SOS Conductores. Todos los derechos reservados.</span><span>Si tomaste, no manejes.</span></div></div>
+</footer>

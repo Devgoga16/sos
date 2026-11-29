@@ -1,0 +1,48 @@
+---
+import '../styles/global.css';
+import IconSprite from '../components/IconSprite.astro';
+import BotonesContacto from '../components/BotonesContacto.astro';
+import { sitio } from '../data/sitio';
+
+interface Props {
+  title?: string;
+  description?: string;
+}
+const { title = sitio.titulo, description = sitio.descripcion } = Astro.props;
+---
+<!doctype html>
+<html lang="es-PE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{title}</title>
+<meta name="description" content={description}>
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="/assets/brand/favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="/assets/brand/svg/sos-icono-app.svg">
+<link rel="apple-touch-icon" href="/assets/brand/png/sos-icono-app-180px.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,600;1,700&display=swap" rel="stylesheet">
+<!-- Aplica el tema guardado antes de pintar, para evitar parpadeos -->
+<script is:inline>
+(function(){var d=document.documentElement;d.classList.add('js');
+  var t=null;try{t=localStorage.getItem('sos-theme')}catch(e){}
+  if(t==='light'||t==='dark')d.setAttribute('data-theme',t);
+  var dark=t?t==='dark':window.matchMedia('(prefers-color-scheme: dark)').matches;
+  d.classList.toggle('theme-dark',dark);
+  var m=document.querySelector('meta[name=theme-color]');if(m)m.content=dark?'#0E0E0D':'#FFFFFF';
+})();
+</script>
+</head>
+<body data-wa={sitio.whatsapp}>
+<IconSprite />
+<div class="page">
+<slot />
+</div>
+<BotonesContacto />
+<script>
+import '../scripts/main.js';
+</script>
+</body>
+</html>

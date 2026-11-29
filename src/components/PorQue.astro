@@ -1,0 +1,25 @@
+---
+import { beneficios } from '../data/beneficios';
+---
+<section class="tinted" id="por-que">
+  <div class="wrap">
+    <div class="head rv">
+      <span class="pill" style="background:var(--surface)">¿Por qué elegirnos?</span>
+      <h2>Confianza, disponibilidad y atención directa</h2>
+      <p>Lo que nos diferencia es simple: estamos cuando nos necesitas y hablas directamente con nosotros.</p>
+    </div>
+    <div class="why-grid">
+      {beneficios.map((b) => (
+        <div class="why rv">
+          <div class="ics"><svg><use href={`#i-${b.icono}`} /></svg></div>
+          <h3>{b.titulo}</h3>
+          <p>{b.texto}</p>
+          <div class="who">
+            <img src="/assets/brand/svg/sos-icono-app.svg" alt="" />
+            <div><b>{b.etiqueta}</b><small>{b.detalle}</small></div>
+          </div>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>
