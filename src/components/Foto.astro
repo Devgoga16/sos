@@ -1,0 +1,33 @@
+---
+// Foto optimizada desde public/assets/fotos (dos tamaños WebP: 800 y 1600 px).
+// Para cambiar una foto, reemplaza los archivos <nombre>-800.webp y <nombre>-1600.webp.
+interface Props {
+  nombre: 'hero' | 'chofer' | 'llaves' | 'delivery' | 'almacen' | 'logistica' | 'lima' | 'noche' | 'delivery2' | 'almacen2' | 'logistica2' | 'llaves2';
+  alt: string;
+  class?: string;
+  sizes?: string;
+  prioridad?: boolean;
+  posicion?: string;
+}
+const TAM: Record<string, [number, number]> = {
+  hero: [1600, 2133], chofer: [1600, 1067], llaves: [1600, 2400], delivery: [1600, 1067],
+  almacen: [1600, 1065], logistica: [1600, 2400], lima: [1600, 1067], noche: [1600, 1067],
+  delivery2: [1600, 1067], almacen2: [1600, 1067], logistica2: [1600, 1067], llaves2: [1600, 1067],
+};
+const { nombre, alt, class: cls, sizes = '(max-width: 900px) 100vw, 50vw', prioridad = false, posicion } = Astro.props;
+const [w, h] = TAM[nombre];
+const base = `/assets/fotos/${nombre}`;
+---
+<img
+  src={`${base}-1600.webp`}
+  srcset={`${base}-800.webp 800w, ${base}-1600.webp 1600w`}
+  sizes={sizes}
+  width={w}
+  height={h}
+  alt={alt}
+  class={cls}
+  loading={prioridad ? 'eager' : 'lazy'}
+  decoding="async"
+  fetchpriority={prioridad ? 'high' : undefined}
+  style={posicion ? `object-position:${posicion}` : undefined}
+/>

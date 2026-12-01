@@ -344,3 +344,123 @@ footer{background:#0B0B0B;color:#BDBDB8;padding:56px 0 0;box-shadow:inset 0 1px 
   .card,.btn,.chan a,.fab{transform:none!important}
   .step::before{transition:none}
 }
+
+/* =========================================================
+   Fotos (más imágenes, menos texto)
+   ========================================================= */
+/* Portada: collage de servicios */
+.hero-gal{display:grid;grid-template-columns:1.25fr 1fr .85fr;grid-template-rows:230px 230px;gap:14px;margin-top:48px;text-align:left}
+.hg{position:relative;border-radius:22px;overflow:hidden;background:var(--bg-2);margin:0;isolation:isolate}
+.hg img{width:100%;height:100%;object-fit:cover;display:block;transition:transform 900ms var(--ease-out)}
+.hg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(0,0,0,.45));pointer-events:none}
+.hg-a{grid-column:1;grid-row:1/3}.hg-b{grid-column:2;grid-row:1}.hg-c{grid-column:2;grid-row:2}.hg-d{grid-column:3;grid-row:1/3}
+.hg-tag{position:absolute;left:14px;bottom:14px;z-index:1;display:inline-flex;align-items:center;gap:7px;background:rgba(255,255,255,.94);color:#111;font-size:12.5px;font-weight:600;border-radius:999px;padding:6px 12px}
+.hg-tag .dot{width:7px;height:7px;border-radius:50%;background:#25D366;box-shadow:0 0 0 3px rgba(37,211,102,.25)}
+.hg-card{position:absolute;right:14px;top:14px;z-index:1;display:flex;align-items:center;gap:10px;background:var(--surface);color:var(--ink);border-radius:16px;padding:10px 14px 10px 10px;box-shadow:0 16px 40px -16px rgba(0,0,0,.5)}
+.hg-card b{display:block;font-size:14px;font-weight:650}
+.hg-card small{display:block;font-size:12px;color:var(--muted)}
+.hg-ic{width:36px;height:36px;border-radius:11px;background:var(--amber);color:#111;display:grid;place-items:center;flex:none}
+.hg-ic svg{width:18px;height:18px}
+.js .hero-gal.rv .hg img{transform:scale(1.07)}
+.js .hero-gal.rv.in .hg img{transform:none}
+.js .hero-gal.rv .hg-card{opacity:0;transform:translateY(8px) scale(.97);transition:opacity 500ms var(--ease-out) 450ms,transform 600ms var(--ease-out) 450ms}
+.js .hero-gal.rv.in .hg-card{opacity:1;transform:none}
+
+/* Servicios: tarjetas con foto */
+.svc-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.svc{position:relative;display:block;border-radius:22px;overflow:hidden;aspect-ratio:3/4;background:#111;color:#fff;isolation:isolate;transition:transform 250ms var(--ease-out),box-shadow 250ms ease}
+.svc img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform 700ms var(--ease-out)}
+.svc::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(0,0,0,0) 30%,rgba(0,0,0,.85))}
+.svc-ov{position:absolute;left:0;right:0;bottom:0;padding:20px}
+.svc-tag{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:#111;background:var(--amber);border-radius:999px;padding:4px 10px;margin-bottom:10px}
+.svc h3{color:#fff;font-size:21px;font-weight:650;margin-bottom:4px}
+.svc p{color:rgba(255,255,255,.84);font-size:14px;line-height:1.4}
+.svc-go{display:inline-flex;align-items:center;gap:6px;margin-top:12px;font-weight:650;font-size:14px;color:var(--amber)}
+.svc-go svg{width:16px;height:16px;transition:transform 200ms var(--ease-out)}
+.svc:active{transform:scale(.98)}
+
+/* Pasos con ícono */
+.step .lab{align-items:center}
+.step-ic{width:36px;height:36px;border-radius:11px;background:var(--amber-soft);color:var(--amber-deep);display:grid;place-items:center}
+.step-ic svg{width:18px;height:18px}
+
+/* Nosotros: foto + texto */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.split-img{position:relative;margin:0;border-radius:26px;overflow:hidden;aspect-ratio:5/4;background:var(--bg-2)}
+.split-img img{width:100%;height:100%;object-fit:cover;display:block}
+.split-badge{position:absolute;left:18px;bottom:18px;display:flex;align-items:center;gap:12px;background:var(--surface);color:var(--ink);border-radius:18px;padding:12px 18px;box-shadow:0 16px 40px -16px rgba(0,0,0,.5)}
+.split-badge b{font-size:36px;font-weight:700;line-height:1;color:var(--amber-deep)}
+.split-badge span{font-size:13px;font-weight:600;line-height:1.3}
+.split-txt h2{font-size:clamp(30px,4vw,44px);margin:16px 0 12px}
+.split-txt>p{color:var(--muted);font-size:17px;margin-bottom:24px}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:28px}
+.facts div{display:flex;align-items:center;gap:10px;border:1px solid var(--line);border-radius:14px;padding:12px 14px;background:var(--surface)}
+.facts svg{width:18px;height:18px;color:var(--amber-deep);flex:none}
+.facts b{font-size:14px;font-weight:600}
+
+/* ¿Por qué elegirnos?: lista corta + foto */
+.why-split{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+.why-txt h2{font-size:clamp(30px,4vw,44px);margin:16px 0 8px}
+.why-lead{color:var(--muted);font-size:17px;margin-bottom:28px}
+.why-list{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.why-item{display:flex;gap:14px;align-items:flex-start;background:var(--surface);border:1px solid var(--why-line);border-radius:18px;padding:18px}
+.why-ic{width:42px;height:42px;border-radius:13px;background:var(--amber);color:#111;display:grid;place-items:center;flex:none}
+.why-ic svg{width:20px;height:20px}
+.why-item h3{font-size:16px;font-weight:650;margin-bottom:3px}
+.why-item p{color:var(--muted);font-size:14px;line-height:1.4}
+.why-img{position:relative;margin:0;border-radius:26px;overflow:hidden;aspect-ratio:4/5;background:var(--bg-2)}
+.why-img img{width:100%;height:100%;object-fit:cover;display:block}
+.why-img figcaption{position:absolute;left:16px;right:16px;bottom:16px;background:rgba(17,17,17,.8);color:#fff;border-radius:16px;padding:14px 16px}
+.why-img figcaption b{display:block;font-size:15px}
+.why-img figcaption span{font-size:13px;color:#D6D2C9}
+
+/* Cobertura con foto de Lima */
+.box-foto{position:relative;padding:0;overflow:hidden;min-height:440px;display:flex;align-items:flex-end;border:0;background:#111;isolation:isolate}
+.box-foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.box-foto::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(0,0,0,0) 25%,rgba(0,0,0,.82))}
+.box-foto-txt{padding:28px;color:#fff}
+.box-foto-txt h3{color:#fff;font-size:28px}
+.box-foto-txt>p{color:#E4E1DA;font-size:15px;margin-bottom:4px}
+.box-foto .list li{color:#fff}
+.box-foto .list svg{color:var(--amber)}
+.pill-dark{background:rgba(255,179,61,.2);color:var(--amber)}
+
+/* Banda final con foto */
+.cta-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+
+@media (hover:hover) and (pointer:fine){
+  .js .hero-gal.rv.in .hg:hover img{transform:scale(1.04)}
+  .svc:hover{box-shadow:0 24px 50px -24px rgba(0,0,0,.55)}
+  .svc:hover img{transform:scale(1.05)}
+  .svc:hover .svc-go svg{transform:translateX(3px)}
+}
+@media (max-width:1100px){
+  .svc-grid{grid-template-columns:repeat(2,1fr)}
+  .svc{aspect-ratio:4/3}
+}
+@media (max-width:900px){
+  .hero-gal{grid-template-columns:1fr 1fr 1fr;grid-template-rows:300px 120px;gap:10px;margin-top:36px}
+  .hg{border-radius:18px}
+  .hg-a{grid-column:1/4;grid-row:1}.hg-b{grid-column:1;grid-row:2}.hg-c{grid-column:2;grid-row:2}.hg-d{grid-column:3;grid-row:2}
+  .hg-b .hg-tag,.hg-c .hg-tag,.hg-d .hg-tag{left:8px;bottom:8px;font-size:11px;padding:4px 9px}
+  .split,.why-split{grid-template-columns:1fr;gap:32px}
+  .why-img{aspect-ratio:4/3}
+  .box-foto{min-height:380px}
+}
+@media (max-width:640px){
+  .svc-scroll{overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;scroll-padding:0 16px}
+  .svc-scroll::-webkit-scrollbar{display:none}
+  .svc-grid{display:flex;gap:12px;padding:0 16px}
+  .svc{flex:0 0 80%;aspect-ratio:3/4;scroll-snap-align:start}
+  .svc-grid::after{content:"";flex:0 0 4px}
+  .hero-gal{grid-template-rows:260px 104px}
+  .hg-card{right:10px;top:10px;padding:8px 12px 8px 8px}
+  .hg-card small{display:none}
+  .why-list{grid-template-columns:1fr}
+  .facts div{padding:10px 12px}
+  .facts b{font-size:13px}
+}
+@media (prefers-reduced-motion:reduce){
+  .js .hero-gal.rv .hg img,.js .hero-gal.rv .hg-card{transform:none}
+  .svc img,.hg img{transition:none}
+}

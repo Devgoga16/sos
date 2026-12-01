@@ -1,25 +1,25 @@
 ---
 import { sitio } from '../data/sitio';
+import Foto from './Foto.astro';
 ---
 <section style="padding-top:24px">
   <div class="wrap cc-grid">
-    <div class="box rv" id="cobertura">
-      <span class="pill">Cobertura</span>
-      <h3>Atendemos en Lima, Perú</h3>
-      <p>Si tu servicio involucra otra zona o un recorrido especial, consúltanos y te confirmamos la disponibilidad.</p>
-      <div class="map">
-        <iframe title="Mapa de Lima, Perú" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Lima,+Per%C3%BA&z=11&output=embed"></iframe>
-        <span class="tag-float"><span class="dot" style="background:#FFB33D"></span>Zona de atención: Lima</span>
+    <div class="box box-foto rv" id="cobertura">
+      <Foto nombre="lima" alt="Vista de la Costa Verde de Lima con autos en la vía" sizes="(max-width: 900px) 100vw, 50vw" />
+      <div class="box-foto-txt">
+        <span class="pill pill-dark">Cobertura</span>
+        <h3>Atendemos en Lima</h3>
+        <p>¿Otra zona o un viaje especial? Consúltanos.</p>
+        <ul class="list">
+          <li><svg><use href="#i-pin"/></svg>Lima, Perú</li>
+          <li><svg><use href="#i-clock"/></svg>Siempre abiertos</li>
+        </ul>
       </div>
-      <ul class="list">
-        <li><svg><use href="#i-pin"/></svg>Lima, Perú</li>
-        <li><svg><use href="#i-clock"/></svg>Siempre abiertos</li>
-      </ul>
     </div>
     <div class="box rv" id="contacto">
       <span class="pill">Contacto</span>
       <h3>Solicita tu cotización</h3>
-      <p>Elige un canal o completa el formulario: se abrirá WhatsApp con tu mensaje listo para enviar.</p>
+      <p>Completa y se abrirá WhatsApp con tu mensaje listo.</p>
       <div class="chan">
         <a class="wa-link" href="#" data-msg="Hola SOS Conductores, quisiera solicitar una cotización."><span class="ic wa"><svg><use href="#i-wa"/></svg></span><span><small>WhatsApp</small><b>{sitio.telefonoIntl}</b></span></a>
         <a href={`mailto:${sitio.correo}`}><span class="ic"><svg><use href="#i-mail"/></svg></span><span><small>Correo</small><b>{sitio.correo}</b></span></a>
@@ -32,7 +32,7 @@ import { sitio } from '../data/sitio';
         <div class="field"><label for="f-zone">Distrito o zona</label><input id="f-zone" name="zone" placeholder="Ej.: Miraflores"></div>
         <div class="field"><label for="f-msg">¿Qué necesitas?</label><textarea id="f-msg" name="msg" placeholder="Fecha, horario y detalles del servicio"></textarea></div>
         <button class="btn btn-pri" type="submit"><svg><use href="#i-wa"/></svg>Enviar por WhatsApp</button>
-        <p class="note">No guardamos tus datos: el mensaje se envía desde tu WhatsApp.</p>
+        <p class="note">No guardamos tus datos.</p>
       </form>
     </div>
   </div>
